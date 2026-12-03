@@ -3,6 +3,7 @@
 /isa
 *.so
 __pycache__/
+.venv/
 benchmarks/prompts/long*.json
 
 # regenerable code-context prompts
