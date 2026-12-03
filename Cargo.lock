@@ -216,6 +216,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "xf-serve"
+version = "0.1.0"
+dependencies = [
+ "serde_json",
+ "xeflash-core",
+ "xeflash-model",
+ "xeflash-runtime",
+]
+
+[[package]]
 name = "xf-validate"
 version = "0.1.0"
 dependencies = [
